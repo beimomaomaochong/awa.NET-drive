@@ -9,5 +9,3 @@
 [神秘视频:B站](https://www.bilibili.com/video/BV1UT42167xb/)
 
 [神秘视频:YouTube](https://youtu.be/dQw4w9WgXcQ?si=fILlJNTQK5_w3XRC/)
-
-[discord群组]（https://discord.gg/PmJpghnTeJ）
